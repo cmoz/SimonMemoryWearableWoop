@@ -11,6 +11,10 @@ Note: There are FIVE conductive pieces, NOT 7! Initially, I was going to try for
 <img width="877" height="533" alt="Screenshot 2025-11-04 154914" src="https://github.com/user-attachments/assets/35664ef2-1441-4996-9984-fcc5c41f74ff" />
 
 
+## ESP32 30-pin version
+
+Using the ESP32 DevKit 30-pin board from the Tinker Tailor kit? Use the code in the [ESP32-30pin](ESP32-30pin) folder - touch strips on D13, D14, D27, D33, D32 and LEDs on D18.
+
 ## 2026 update - much more reliable touch
 
 The game now works properly with conductive fabric:
